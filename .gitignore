@@ -1,0 +1,84 @@
+# ---------------------------
+# Flutter / Dart / Pub
+# ---------------------------
+
+# Dart tool files
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Flutter plugin / generated files
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins-dependencies
+build/
+generated_plugin_registrant.dart
+
+# ---------------------------
+# iOS
+# ---------------------------
+
+# Xcode
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/ephemeral/
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Avoid committing local configuration
+ios/local.properties
+
+# ---------------------------
+# Android
+# ---------------------------
+
+# Gradle
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+
+# Kotlin/Java files
+*.class
+*.jar
+
+# ---------------------------
+# macOS
+# ---------------------------
+
+# macOS system files
+*.DS_Store
+
+# Flutter macOS build folder
+macos/Flutter/Flutter.framework
+macos/Flutter/Flutter.podspec
+macos/Pods/
+macos/Runner.xcworkspace/
+
+# ---------------------------
+# IDE / Editor
+# ---------------------------
+
+# VS Code
+.vscode/
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# ---------------------------
+# Logs / Misc
+# ---------------------------
+
+# Logs
+*.log
+
+# Temporary / swap files
+*.swp
+*.lock
